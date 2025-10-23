@@ -1,0 +1,239 @@
+/* ====== RESET DAN DASAR ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fdf7fd;
+    color: #333;
+    line-height: 1.6;
+    padding: 0;
+}
+.isi strong {
+    font-size: 4.5em; 
+    color: #6a2f5cc9;  
+    vertical-align: middle; 
+    line-height: 1;
+}
+
+
+/* ====== HEADER ====== */
+#header {
+    background: linear-gradient(to right, #bb7db2, #d5a8c1);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 5px solid #8c5a8c;
+}
+
+#header h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px #6b4a61;
+}
+
+blockquote {
+    font-style: italic;
+    color: #f0f0f0;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+#soekarno {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ffe;
+}
+
+/* ====== NAVIGASI ====== */
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: #eb84d8a0;
+    padding: 10px;
+    gap: 30px;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+ul li a:hover {
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+/* ====== GAMBAR UTAMA ====== */
+.gambar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.gambar img {
+    width: 250px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.gambar img:hover {
+    transform: scale(1.05);
+}
+
+/* ====== ISI ====== */
+.isi {
+    width: 80%;
+    margin: 0 auto 40px;
+    text-align: justify;
+    font-size: 1em;
+}
+
+.isi .jawa {
+    color: #5f3a58df;
+    font-weight: bold;
+}
+
+/* ====== PROFIL ====== */
+#profil {
+    background-color: #f8f1f7;
+    padding: 30px 10%;
+    border-top: 3px solid #8c5a7e;
+}
+
+#profil h3 {
+    color: #6a2f5e;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#profil ul {
+    list-style-type: square;
+    display: block;
+    background: none;
+    color: #333333;
+    padding: 0;
+    justify-content: start;
+}
+
+#profil li {
+    margin: 10px 0;
+}
+
+/* ====== BETERNAK ====== */
+#beternak {
+    background-color: #ffffff;
+    padding: 30px 10%;
+}
+
+#beternak h3 {
+    color: #6a2f69;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#beternak ol {
+    margin-left: 20px;
+}
+
+#beternak li {
+    margin: 15px 0;
+}
+
+#beternak h4 {
+    color: #6b4a64;
+    margin-bottom: 8px;
+}
+
+/* ====== KOLEKSI ====== */
+.koleksi {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background-color: #f9f9f9;
+    padding: 30px;
+}
+
+.koleksi img {
+    width: 180px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.koleksi img:hover {
+    transform: scale(1.05);
+}
+
+/* ====== PROMO ====== */
+.promo {
+    text-align: center;
+    background: linear-gradient(to bottom right, #d5a8d3, #e8f5e9);
+    padding: 40px 20px;
+    border-top: 4px solid #8c5a7c;
+}
+
+.promo h2 {
+    color: #6a2f60;
+    margin-bottom: 20px;
+}
+
+.promo h3 {
+    color: #444;
+}
+
+.promo strong {
+    color: #d94fbb;
+    font-size: 1.2em;
+}
+
+#Wa {
+    color: #64005d;
+    font-weight: bold;
+}
+
+.promo ol {
+    margin-top: 15px;
+    list-style: decimal;
+    display: inline-block;
+    text-align: left;
+}
+
+.promo a {
+    color: #6a2f50;
+    text-decoration: none;
+}
+
+.promo a:hover {
+    text-decoration: underline;
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 768px) {
+    ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .isi, #profil, #beternak {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .gambar img, .koleksi img {
+        width: 90%;
+    }
+}
